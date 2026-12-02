@@ -10,9 +10,9 @@ You need: 1 lb (454 g) plain flour, 1 lb (454 g) soft butter, 1 lb (454 g) caste
 
 Heat oven to 180°C (350°F). Grease and line a 23 cm round tin.
 1. Beat butter and sugar 4 min until pale and fluffy.
-2. Add eggs a little at a time, then vanilla and banana.
+2. Beat in eggs one at a time, then vanilla and banana.
 3. Fold in flour and baking powder until just combined.
-4. Bake 55-60 min until golden; a skewer comes out clean. Cool 15 min in the tin, then on a rack.
+4. Bake 55-60 min until golden and springy; a skewer comes out clean. Cool 15 min in the tin, then on a rack.
 
 Variations: Stir in 100 g dark chocolate chips for a rich, melty bite. Or add 80 g chopped walnuts and 1 tsp cinnamon for warmth and crunch.
 
